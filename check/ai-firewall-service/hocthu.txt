@@ -1,0 +1,28 @@
+2026-01-25 15:30:24,311 - DEBUG - Giá trị của x là: 2
+2026-01-25 15:30:24,315 - INFO - Chương trình đã bắt đầu chạy
+2026-01-25 15:31:38,509 - DEBUG - Giá trị của x là: 2
+2026-01-25 15:31:38,511 - INFO - Chương trình đã bắt đầu chạy
+2026-01-25 15:35:21,709 - DEBUG - Giá trị của x là: 2
+2026-01-25 15:35:21,710 - INFO - Chương trình đã bắt đầu chạy rồi
+2026-01-25 15:35:21,710 - ERROR - Có lỗi xảy ra nè!
+2026-01-25 15:35:21,711 - WARNING - Cảnh báo nha!
+2026-01-25 15:37:22,691 - DEBUG - Giá trị của x là: 2
+2026-01-25 15:37:22,692 - INFO - Chương trình đã bắt đầu chạy rồi
+2026-01-25 15:37:22,692 - ERROR - Có lỗi xảy ra nè!
+2026-01-25 15:37:22,693 - WARNING - Cảnh báo nha!
+2026-01-25 15:38:11,272 - DEBUG - Giá trị của x là: 2
+2026-01-25 15:38:11,273 - INFO - Chương trình đã bắt đầu chạy rồi
+2026-01-25 15:38:11,274 - ERROR - Có lỗi xảy ra nè!
+2026-01-25 15:38:11,274 - WARNING - Cảnh báo nha!
+2026-01-25 15:40:55,002 - DEBUG - Giá trị của x là: 2
+2026-01-25 15:40:55,002 - INFO - Chương trình đã bắt đầu chạy rồi
+2026-01-25 15:40:55,003 - ERROR - Có lỗi xảy ra nè!
+2026-01-25 15:40:55,003 - WARNING - Cảnh báo nha!
+2026-01-26 09:44:44,144 - ERROR - Có lỗi xảy ra nè!
+2026-01-26 09:44:44,147 - WARNING - Cảnh báo nha!
+2026-01-26 09:46:17,745 - ERROR - Có lỗi xảy ra nè!
+2026-01-26 09:46:17,747 - WARNING - Cảnh báo nha!
+2026-01-26 09:47:18,739 - DEBUG - Giá trị của x là: 2
+2026-01-26 09:47:18,739 - INFO - Chương trình đã bắt đầu chạy rồi
+2026-01-26 09:47:18,739 - ERROR - Có lỗi xảy ra nè!
+2026-01-26 09:47:18,740 - WARNING - Cảnh báo nha!

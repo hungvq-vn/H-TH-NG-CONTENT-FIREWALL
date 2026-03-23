@@ -1,0 +1,42 @@
+2026-01-26 10:19:47,969 - [__main__] - DEBUG - Yêu cầu rút tiền: 10 VND
+2026-01-26 10:19:47,970 - [__main__] - INFO - Rút tiền thành công: 10 VND . Còn lại trong tài khoản: 4990 VND
+2026-01-26 10:21:05,088 - [__main__] - DEBUG - Yêu cầu rút tiền: 10 VND
+2026-01-26 10:21:05,089 - [__main__] - INFO - Rút tiền thành công: 10 VND . Còn lại trong tài khoản: 4990 VND
+2026-01-26 10:21:05,090 - [__main__] - DEBUG - Yêu cầu rút tiền: -5 VND
+2026-01-26 10:21:05,091 - [__main__] - ERROR - Số tiền muốn rút -5 phải lớn hơn 0
+2026-01-26 10:21:05,092 - [__main__] - DEBUG - Yêu cầu rút tiền: 6000 VND
+2026-01-26 10:21:05,094 - [__main__] - WARNING - Số tiền muốn rút 6000 vượt quá số dư hiện có
+2026-01-26 10:21:05,097 - [__main__] - DEBUG - Yêu cầu rút tiền: 2000 VND
+2026-01-26 10:21:05,101 - [__main__] - INFO - Rút tiền thành công: 2000 VND . Còn lại trong tài khoản: 2990 VND
+2026-01-26 10:24:20,884 - [__main__] - DEBUG - Yêu cầu rút tiền: 10 VND
+2026-01-26 10:24:20,884 - [__main__] - INFO - Rút tiền thành công: 10 VND . Còn lại trong tài khoản: 4990 VND
+2026-01-26 10:24:20,884 - [__main__] - DEBUG - Yêu cầu rút tiền: -5 VND
+2026-01-26 10:24:20,885 - [__main__] - ERROR - Số tiền muốn rút -5 phải lớn hơn 0
+2026-01-26 10:24:20,885 - [__main__] - DEBUG - Yêu cầu rút tiền: 6000 VND
+2026-01-26 10:24:20,885 - [__main__] - WARNING - Số tiền muốn rút 6000 vượt quá số dư hiện có
+2026-01-26 10:24:20,885 - [__main__] - DEBUG - Yêu cầu rút tiền: 2000 VND
+2026-01-26 10:24:20,885 - [__main__] - INFO - Rút tiền thành công: 2000 VND . Còn lại trong tài khoản: 2990 VND
+2026-01-26 10:25:22,444 - [__main__] - DEBUG - Yêu cầu rút tiền: 10 VND
+2026-01-26 10:25:22,444 - [__main__] - INFO - Rút tiền thành công: 10 VND . Còn lại trong tài khoản: 4990 VND
+2026-01-26 10:25:22,445 - [__main__] - DEBUG - Yêu cầu rút tiền: -5 VND
+2026-01-26 10:25:22,445 - [__main__] - ERROR - Số tiền muốn rút -5 phải lớn hơn 0
+2026-01-26 10:25:22,445 - [__main__] - DEBUG - Yêu cầu rút tiền: 6000 VND
+2026-01-26 10:25:22,445 - [__main__] - WARNING - Số tiền muốn rút 6000 vượt quá số dư hiện có
+2026-01-26 10:25:22,446 - [__main__] - DEBUG - Yêu cầu rút tiền: 2000 VND
+2026-01-26 10:25:22,446 - [__main__] - INFO - Rút tiền thành công: 2000 VND . Còn lại trong tài khoản: 2990 VND
+2026-01-26 13:37:17,655 - [__main__] - DEBUG - Yêu cầu rút tiền: 10 VND
+2026-01-26 13:37:17,656 - [__main__] - INFO - Rút tiền thành công: 10 VND . Còn lại trong tài khoản: 4990 VND
+2026-01-26 13:37:17,656 - [__main__] - DEBUG - Yêu cầu rút tiền: -5 VND
+2026-01-26 13:37:17,656 - [__main__] - ERROR - Số tiền muốn rút -5 phải lớn hơn 0
+2026-01-26 13:37:17,656 - [__main__] - DEBUG - Yêu cầu rút tiền: 6000 VND
+2026-01-26 13:37:17,657 - [__main__] - WARNING - Số tiền muốn rút 6000 vượt quá số dư hiện có
+2026-01-26 13:37:17,657 - [__main__] - DEBUG - Yêu cầu rút tiền: 2000 VND
+2026-01-26 13:37:17,657 - [__main__] - INFO - Rút tiền thành công: 2000 VND . Còn lại trong tài khoản: 2990 VND
+2026-01-26 13:38:49,242 - [__main__] - DEBUG - Yêu cầu rút tiền: 10 VND
+2026-01-26 13:38:49,242 - [__main__] - INFO - Rút tiền thành công: 10 VND . Còn lại trong tài khoản: 4990 VND
+2026-01-26 13:38:49,242 - [__main__] - DEBUG - Yêu cầu rút tiền: -5 VND
+2026-01-26 13:38:49,242 - [__main__] - ERROR - Số tiền muốn rút -5 phải lớn hơn 0
+2026-01-26 13:38:49,243 - [__main__] - DEBUG - Yêu cầu rút tiền: 6000 VND
+2026-01-26 13:38:49,243 - [__main__] - WARNING - Số tiền muốn rút 6000 vượt quá số dư hiện có
+2026-01-26 13:38:49,243 - [__main__] - DEBUG - Yêu cầu rút tiền: 2000 VND
+2026-01-26 13:38:49,243 - [__main__] - INFO - Rút tiền thành công: 2000 VND . Còn lại trong tài khoản: 2990 VND
